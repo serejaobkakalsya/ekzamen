@@ -7,13 +7,17 @@ document.addEventListener('DOMContentLoaded', function() {
     var prevBtn = slider.querySelector('.slider-arrow.prev');
     var nextBtn = slider.querySelector('.slider-arrow.next');
     var current = 0;
+    var interval;
 
     if (slides.length === 0) return;
 
     slides.forEach(function(_, i) {
       var dot = document.createElement('span');
       dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
-      dot.addEventListener('click', function() { goTo(i); });
+      dot.setAttribute('data-index', i);
+      dot.addEventListener('click', function() {
+        goTo(parseInt(this.getAttribute('data-index')));
+      });
       dotsContainer.appendChild(dot);
     });
 
@@ -25,13 +29,18 @@ document.addEventListener('DOMContentLoaded', function() {
       slider.querySelectorAll('.slider-dot')[current].classList.add('active');
     }
 
-    if (prevBtn) {
-      prevBtn.addEventListener('click', function() { goTo(current - 1); });
-    }
-    if (nextBtn) {
-      nextBtn.addEventListener('click', function() { goTo(current + 1); });
+    function resetInterval() {
+      clearInterval(interval);
+      interval = setInterval(function() { goTo(current + 1); }, 3000);
     }
 
-    setInterval(function() { goTo(current + 1); }, 3000);
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function() { goTo(current - 1); resetInterval(); });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function() { goTo(current + 1); resetInterval(); });
+    }
+
+    interval = setInterval(function() { goTo(current + 1); }, 3000);
   });
 });
