@@ -125,22 +125,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
-  const hints = {
-    login: 'Латинские буквы и цифры, минимум 6 символов',
-    password: 'Минимум 6 символов',
-    full_name: 'Введите фамилию, имя и отчество',
-    phone: 'Формат: +7 (XXX) XXX-XX-XX',
-    email: 'Ваш действующий адрес электронной почты'
-  };
-
   document.querySelectorAll('#register-form .form-group input').forEach(function(input) {
     input.addEventListener('focus', function() {
-      const hint = this.closest('.form-group').querySelector('.hint');
+      var hint = this.closest('.form-group').querySelector('.hint');
       if (hint) hint.style.opacity = '1';
     });
     input.addEventListener('blur', function() {
-      const hint = this.closest('.form-group').querySelector('.hint');
+      var hint = this.closest('.form-group').querySelector('.hint');
       if (hint) hint.style.opacity = '0.5';
+    });
+    input.addEventListener('input', function() {
+      var error = this.closest('.form-group').querySelector('.error-text');
+      if (error) error.style.display = 'none';
     });
   });
 });
