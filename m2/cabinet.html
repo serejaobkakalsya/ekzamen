@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=390, initial-scale=1.0">
+  <title>Личный кабинет — Учусь.РФ</title>
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <div class="status-bar">
+    <span>9:41</span>
+    <span>&#x1F4F6; &#x1F50B; &#x1F4A1;</span>
+  </div>
+
+  <div class="app-header">
+    <span class="logo">Учусь.РФ</span>
+    <div class="nav-icons">
+      <a href="logout.html">&#x1F6AA;</a>
+    </div>
+  </div>
+
+  <h2 class="page-title">Личный кабинет</h2>
+
+  <p style="padding: 0 20px 12px; color: #666; font-size: 0.9rem;">Добро пожаловать, Иван Иванов!</p>
+
+  <div class="slider-container" style="width:350px;height:180px;margin-bottom:20px;">
+    <div class="slider-track">
+      <div class="slider-slide active" style="background:linear-gradient(135deg,#667eea,#764ba2);">
+        Онлайн-обучение — удобно и эффективно
+      </div>
+      <div class="slider-slide" style="background:linear-gradient(135deg,#f093fb,#f5576c);">
+        Курсы повышения квалификации
+      </div>
+      <div class="slider-slide" style="background:linear-gradient(135deg,#4facfe,#00f2fe);">
+        Профессиональная переподготовка
+      </div>
+      <div class="slider-slide" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">
+        Охрана труда и безопасность
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-arrow prev">&#10094;</button>
+      <button class="slider-arrow next">&#10095;</button>
+    </div>
+    <div class="slider-dots"></div>
+  </div>
+
+  <h3 style="padding:0 20px 12px;font-size:1rem;">Мои заявки</h3>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Современные педагогические технологии</span>
+      <span class="badge badge-done">Завершено</span>
+    </div>
+    <div class="card-body">
+      Тип: Повышение квалификации<br>
+      Старт: 01.06.2026<br>
+      Оплата: Банковская карта
+    </div>
+    <div style="padding: 8px 0 0;">
+      <p class="review-text">Ваш отзыв: «Отличный курс! Всё очень понравилось.»</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Управление IT-проектами</span>
+      <span class="badge badge-active">Идет обучение</span>
+    </div>
+    <div class="card-body">
+      Тип: Повышение квалификации<br>
+      Старт: 15.07.2026<br>
+      Оплата: Банковский перевод
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Охрана труда для руководителей</span>
+      <span class="badge badge-new">Новая</span>
+    </div>
+    <div class="card-body">
+      Тип: Охрана труда<br>
+      Старт: 01.08.2026<br>
+      Оплата: Электронные деньги
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Переподготовка на веб-разработчика</span>
+      <span class="badge badge-done">Завершено</span>
+    </div>
+    <div class="card-body">
+      Тип: Переподготовка<br>
+      Старт: 10.05.2026<br>
+      Оплата: Наличные
+    </div>
+    <form class="review-form" style="padding-top:10px;">
+      <textarea placeholder="Оставьте отзыв о курсе..."></textarea>
+      <button type="submit" class="btn btn-small btn-primary" style="margin:8px 0 0;">Отправить отзыв</button>
+    </form>
+  </div>
+
+  <a href="application.html" class="btn btn-primary">Новая заявка</a>
+
+  <div style="height: 80px;"></div>
+
+  <div class="tab-bar">
+    <a href="index.html" class="tab-item">
+      <span class="tab-icon">&#x1F3E0;</span>
+      <span>Главная</span>
+    </a>
+    <a href="cabinet.html" class="tab-item active">
+      <span class="tab-icon">&#x1F464;</span>
+      <span>Кабинет</span>
+    </a>
+    <a href="application.html" class="tab-item">
+      <span class="tab-icon">&#x1F4CB;</span>
+      <span>Заявка</span>
+    </a>
+    <a href="login.html" class="tab-item">
+      <span class="tab-icon">&#x1F512;</span>
+      <span>Вход</span>
+    </a>
+  </div>
+
+  <script src="js/slider.js"></script>
+</body>
+</html>

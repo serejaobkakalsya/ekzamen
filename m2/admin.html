@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=390, initial-scale=1.0">
+  <title>Администрирование — Учусь.РФ</title>
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <div class="status-bar">
+    <span>9:41</span>
+    <span>&#x1F4F6; &#x1F50B; &#x1F4A1;</span>
+  </div>
+
+  <div class="app-header">
+    <span class="logo">Учусь.РФ</span>
+    <div class="nav-icons">
+      <span style="font-size:0.75rem;color:#667eea;font-weight:700;">Admin</span>
+      <a href="index.html">&#x1F6AA;</a>
+    </div>
+  </div>
+
+  <h2 class="page-title">Панель управления</h2>
+
+  <div class="stats-row">
+    <div class="stat-item new">Новых: 3</div>
+    <div class="stat-item active">В обучении: 5</div>
+    <div class="stat-item done">Завершено: 12</div>
+  </div>
+
+  <div class="filter-bar">
+    <select>
+      <option>Все статусы</option>
+      <option>Новая</option>
+      <option>Идет обучение</option>
+      <option>Обучение завершено</option>
+    </select>
+    <select>
+      <option>По дате создания</option>
+      <option>По дате старта</option>
+      <option>По статусу</option>
+    </select>
+  </div>
+
+  <div class="admin-list">
+    <div class="admin-item">
+      <div class="admin-item-header">
+        <span class="admin-item-name">Иванов Иван</span>
+        <span class="badge badge-new">Новая</span>
+      </div>
+      <div class="admin-item-body">
+        Курс: Современные педагогические технологии<br>
+        Старт: 01.08.2026 | Карта
+      </div>
+      <div class="admin-actions">
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: Идет обучение')">В обучение</a>
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: Завершено')">Завершено</a>
+      </div>
+    </div>
+
+    <div class="admin-item">
+      <div class="admin-item-header">
+        <span class="admin-item-name">Петров Пётр</span>
+        <span class="badge badge-active">Идет обучение</span>
+      </div>
+      <div class="admin-item-body">
+        Курс: Управление IT-проектами<br>
+        Старт: 15.07.2026 | Перевод
+      </div>
+      <div class="admin-actions">
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: Новая')">Новая</a>
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: Завершено')">Завершено</a>
+      </div>
+    </div>
+
+    <div class="admin-item">
+      <div class="admin-item-header">
+        <span class="admin-item-name">Сидорова Анна</span>
+        <span class="badge badge-done">Завершено</span>
+      </div>
+      <div class="admin-item-body">
+        Курс: Охрана труда для руководителей<br>
+        Старт: 01.06.2026 | Эл. деньги
+      </div>
+      <div class="admin-actions">
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: Новая')">Новая</a>
+        <a href="#" class="btn btn-small btn-outline" onclick="alert('Статус изменён на: В обучение')">В обучение</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="height: 80px;"></div>
+</body>
+</html>

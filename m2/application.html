@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=390, initial-scale=1.0">
+  <title>Оформление заявки — Учусь.РФ</title>
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <div class="status-bar">
+    <span>9:41</span>
+    <span>&#x1F4F6; &#x1F50B; &#x1F4A1;</span>
+  </div>
+
+  <div class="app-header">
+    <span class="logo">Учусь.РФ</span>
+    <div class="nav-icons">
+      <a href="cabinet.html">&#x2716;</a>
+    </div>
+  </div>
+
+  <h2 class="page-title">Оформление заявки</h2>
+
+  <form onsubmit="event.preventDefault(); alert('Заявка успешно отправлена!');">
+    <div class="form-group">
+      <label for="course">Выберите курс</label>
+      <select id="course" required>
+        <option value="">— Выберите курс —</option>
+        <optgroup label="Повышение квалификации">
+          <option>Современные педагогические технологии</option>
+          <option>Управление IT-проектами</option>
+        </optgroup>
+        <optgroup label="Переподготовка">
+          <option>Профессиональная переподготовка бухгалтеров</option>
+          <option>Переподготовка на веб-разработчика</option>
+        </optgroup>
+        <optgroup label="Охрана труда">
+          <option>Охрана труда для руководителей</option>
+          <option>Пожарная безопасность</option>
+        </optgroup>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="date">Предпочтительная дата старта</label>
+      <input type="text" id="date" placeholder="ДД.ММ.ГГГГ" required>
+    </div>
+
+    <div class="form-group">
+      <label for="payment">Способ оплаты</label>
+      <select id="payment" required>
+        <option value="">— Выберите способ —</option>
+        <option>Банковская карта</option>
+        <option>Банковский перевод</option>
+        <option>Электронные деньги</option>
+        <option>Наличные</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Отправить заявку</button>
+  </form>
+
+  <div style="height: 80px;"></div>
+
+  <div class="tab-bar">
+    <a href="index.html" class="tab-item">
+      <span class="tab-icon">&#x1F3E0;</span>
+      <span>Главная</span>
+    </a>
+    <a href="cabinet.html" class="tab-item">
+      <span class="tab-icon">&#x1F464;</span>
+      <span>Кабинет</span>
+    </a>
+    <a href="application.html" class="tab-item active">
+      <span class="tab-icon">&#x1F4CB;</span>
+      <span>Заявка</span>
+    </a>
+    <a href="login.html" class="tab-item">
+      <span class="tab-icon">&#x1F512;</span>
+      <span>Вход</span>
+    </a>
+  </div>
+</body>
+</html>
